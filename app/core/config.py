@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     groq_api_key: str = ""
     tavily_api_key: str = ""
     pinecone_api_key: str = ""
-    pinecone_namsepace: str = ""
+    pinecone_namespace: str = ""
     pinecone_index_name: str = ""
     embedding_model: str = "text-embedding-3-small"
     openai_model: str = "gpt-4o-mini"
